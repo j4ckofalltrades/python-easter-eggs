@@ -203,6 +203,16 @@ class code(object)
 SyntaxError: You found it!
 ```
 
+### 16. Breakfast of Champions[^breakfast-of-champions]
+
+```py
+>>> import __phello__.spam
+>>> __phello__.spam.main()
+Hello World!
+>>> import __phello__.ham
+>>> import __phello__.ham.eggs
+```
+
 [^hello-world]: Easiest hello world program in a language without calling any function
 [^the-classic]: Each and every line is the philosophy of Python's design and is a supreme holy guide
 [^missing-zen]: Maybe just to show that there always should be a new line at the end of a file!
@@ -217,6 +227,7 @@ SyntaxError: You found it!
 [^pep-401]: The [PEP 401](https://www.python.org/dev/peps/pep-0401/) is an April Fools' Joke - The PEP's number is 401, i.e. 4/01 or April 1st (April Fools' Day). The PEP states that Guido van Rossum is stepping down. The new title given to him would be pronounced "BDEVIL" (Benevolent Dictator Emeritus Vacationing Indefinitely from the Language) and Guido's successor will be Barry Warsaw, or as he is affectionately known, Uncle Barry. Uncle Barry's official title is "FLUFL" (Friendly Language Uncle For Life). There are in-jokes about the Parrot virtual machine and the "non-existent" Python Secret Underground (possibly a throw-back to ["TINC" on USENET](https://en.wikipedia.org/wiki/There_Is_No_Cabal)).
 [^inpynite]: [Source](https://www.reddit.com/r/Python/comments/6wrd8t/nice_lil_easter_egg_i_suppose/).
 [^peg-parser]: See [this answer](https://stackoverflow.com/a/65487013/14362510)
+[^breakfast-of-champions]: [Frozen modules](https://github.com/python/cpython/blob/main/Python/frozen.c) used for testing and is a reference to Monty Python's [SPAM sketch](https://cs.stanford.edu/people/eroberts/cs181/projects/spam/sketch.HTML)
 
 ## Add more
 
